@@ -1,0 +1,12 @@
+[submodule "Core-Platform"]
+	path = Core-Platform
+	url = https://github.com/nick-crowley/Core-Platform.git
+[submodule "Core-COM"]
+	path = Core-COM
+	url = https://github.com/nick-crowley/Core-COM.git
+[submodule "Core-Data"]
+	path = Core-Data
+	url = https://github.com/nick-crowley/Core-Data.git
+[submodule "Core-Forms"]
+	path = Core-Forms
+	url = https://github.com/nick-crowley/Core-Forms.git

@@ -1,0 +1,8 @@
+/build/
+/.vs/
+/x64/
+/TestResults/
+*.user
+*.7z
+/Core.sln
+/.claude/scheduled_tasks.lock
